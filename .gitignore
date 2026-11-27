@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+data/
+*.npy
+*.npz
+*.pth
+*.pt
+*_metrics.json
+*_qformats.json
+*_hardware_table.csv
+*_saturation.csv
+sigmoid_lut*/
+.ipynb_checkpoints/
